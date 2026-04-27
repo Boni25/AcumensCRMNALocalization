@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="en-US" original="Acumens CRM Enhancements(NA)">
+    <body>
+      <group id="body">
+        <trans-unit id="Codeunit 4163655383 - NamedType 95063322" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Tax Breakdown:</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit AQDCRMLocalizationMgt - NamedType Text003</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 4163655383 - NamedType 732759939" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Other Taxes</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit AQDCRMLocalizationMgt - NamedType Text004</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 4163655383 - NamedType 1370456556" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Tax:</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit AQDCRMLocalizationMgt - NamedType Text005</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 4163655383 - NamedType 2008153173" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Tax Breakdown:</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit AQDCRMLocalizationMgt - NamedType Text006</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 4163655383 - NamedType 2645849790" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Tax:</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit AQDCRMLocalizationMgt - NamedType Text007</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 4163655383 - NamedType 3283546407" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Tax:</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit AQDCRMLocalizationMgt - NamedType Text008</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 4163655383 - NamedType 1664139952" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Tax (%1%):</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit AQDCRMLocalizationMgt - NamedType Text010</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 198603260 - Action 2980050641 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3333183739">
+          <source>View detailed information about sales to your customers.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension AQD CRM RC Ext - Action AQDS&amp;ales Statistics - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 198603260 - Action 2980050641 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3333183739">
+          <source>S&amp;ales Statistics</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension AQD CRM RC Ext - Action AQDS&amp;ales Statistics - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 198603260 - Action 1388895697 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3333183739">
+          <source>View amounts for sales, profit, invoice discount, and payment discount, as well as profit percentage, for each salesperson for a selected period. The report also shows the adjusted profit and adjusted profit percentage, which reflect any changes to the original costs of the items in the sales.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension AQD CRM RC Ext - Action AQDSalesperson - Sales &amp;Statistics - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 198603260 - Action 1388895697 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3333183739">
+          <source>Salesperson - Sales &amp;Statistics</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension AQD CRM RC Ext - Action AQDSalesperson - Sales &amp;Statistics - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>

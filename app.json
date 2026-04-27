@@ -1,0 +1,40 @@
+{
+  "id": "b9969e03-2391-4ffc-aa5d-391f32bc324a",
+  "name": "Acumens NA Localization for Acumens CRM Enhancements (NA)",
+  "publisher": "SBC Dynamics ERP",
+  "version": "25.1023.0.03",
+"brief": "Optimize CRM workflows with Acumens CRM Enhancements",
+  "description": "The Acumens CRM Enhancements solution enhance the Customer Relationship Management (CRM) capabilities of Microsoft Dynamics 365 Business Central. It provides features to enhance salesperson login, categorize contacts, streamline interactions and opportunities, improve sales quote processing, and enable easy email communications. It provides insights to enable data driven decision making. Acumens CRM is tailored for businesses looking to streamline and optimize their CRM processes",
+  "privacyStatement": "https://www.sbcdynamicserp.com/microsoft-dynamics-nav-bc-addons-and-extensions/",
+  "EULA": "https://www.sbcdynamicserp.com/microsoft-dynamics-nav-bc-addons-and-extensions/",
+  "help": "https://www.sbcdynamicserp.com/support/?crmenhancementsapp=yes",
+  "url": "https://www.sbcdynamicserp.com/acumens-crm-enhancements/",
+  "contextSensitiveHelpUrl": "https://www.sbcdynamicserp.com/microsoft-dynamics-nav-bc-addons-and-extensions/",
+  "logo": "./src/Media/Acumens CRM Enhancements.png",
+  "dependencies": [
+    {
+    "id": "11ca1180-8367-4ba9-b280-9ee304870c07",
+    "name": "Acumens Mobile Sales & CRM (WW)",
+    "publisher": "SBC Dynamics ERP",
+    "version": "25.1023.0.53"
+  }],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "27.0.0.0",
+  "idRanges": [
+    {
+      "from": 14280450,
+      "to": 14280503
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": false,
+    "allowDownloadingSource": false,
+    "includeSourceInSymbolFile": false
+  },
+  "runtime": "16.0",
+  "features": [
+    "NoImplicitWith",
+    "TranslationFile"
+  ]
+}
